@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nuestros Servicios - ConfiaCont Professional | Expertos en Contabilidad y Consultoría Financiera Bolivia</title>
+    <meta name="description" content="Servicios integrales de contabilidad, asesoría tributaria, auditoría externa y consultoría financiera en Bolivia. ConfiaCont Professional: tu socio estratégico para el crecimiento empresarial." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fconfiacont8363back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <nav class="bg-white shadow-soft sticky top-0 z-50">
+        <div class="container-custom">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center">
+                        <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-text-primary">ConfiaCont</h1>
+                        <p class="text-xs text-text-secondary">Professional</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-smooth">Inicio</a>
+                    <a href="about.html" class="text-text-secondary hover:text-primary transition-smooth">Sobre Nosotros</a>
+                    <a href="services.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Servicios</a>
+                    <a href="client_success_center.html" class="text-text-secondary hover:text-primary transition-smooth">Clientes</a>
+                    <a href="resources.html" class="text-text-secondary hover:text-primary transition-smooth">Recursos</a>
+                    <a href="contact.html" class="text-text-secondary hover:text-primary transition-smooth">Contacto</a>
+                </div>
+
+                <!-- WhatsApp CTA Button -->
+                <div class="hidden lg:block">
+                    <a href="https://wa.me/59171419463?text=Hola,%20necesito%20información%20sobre%20sus%20servicios%20contables" class="btn-primary flex items-center space-x-2" target="_blank">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.386"/>
+                        </svg>
+                        <span>Consulta Gratis</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden p-2" id="mobile-menu-btn">
+                    <svg class="w-6 h-6 text-text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div class="lg:hidden hidden" id="mobile-menu">
+                <div class="py-4 space-y-4 border-t border-surface-200">
+                    <a href="homepage.html" class="block text-text-secondary">Inicio</a>
+                    <a href="about.html" class="block text-text-secondary">Sobre Nosotros</a>
+                    <a href="services.html" class="block text-primary font-semibold">Servicios</a>
+                    <a href="client_success_center.html" class="block text-text-secondary">Clientes</a>
+                    <a href="resources.html" class="block text-text-secondary">Recursos</a>
+                    <a href="contact.html" class="block text-text-secondary">Contacto</a>
+                    <a href="https://wa.me/59171419463?text=Hola,%20necesito%20información%20sobre%20sus%20servicios%20contables" class="btn-primary inline-flex items-center space-x-2 mt-4" target="_blank">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.386"/>
+                        </svg>
+                        <span>Consulta Gratis</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-secondary-50 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <svg class="w-full h-full" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#grid)" class="text-primary"/>
+            </svg>
+        </div>
+
+        <div class="container-custom section-padding relative">
+            <div class="text-center space-y-8 max-w-4xl mx-auto">
+                <div class="space-y-4">
+                    <h1 class="text-4xl lg:text-6xl font-bold text-text-primary leading-tight">
+                        Nuestros <span class="text-gradient">Servicios</span>
+                    </h1>
+                    <p class="text-lg text-text-secondary leading-relaxed">
+                        Soluciones financieras integrales diseñadas específicamente para el entorno empresarial boliviano. 
+                        Transformamos la complejidad financiera en claridad empresarial para impulsar tu crecimiento.
+                    </p>
+                </div>
+
+                <!-- Service Categories Quick Nav -->
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="#contabilidad" class="bg-white text-primary font-medium py-2 px-4 rounded-lg hover:bg-primary hover:text-white transition-smooth">
+                        Contabilidad
+                    </a>
+                    <a href="#tributaria" class="bg-white text-primary font-medium py-2 px-4 rounded-lg hover:bg-primary hover:text-white transition-smooth">
+                        Asesoría Tributaria
+                    </a>
+                    <a href="#auditoria" class="bg-white text-primary font-medium py-2 px-4 rounded-lg hover:bg-primary hover:text-white transition-smooth">
+                        Auditoría
+                    </a>
+                    <a href="#consultoria" class="bg-white text-primary font-medium py-2 px-4 rounded-lg hover:bg-primary hover:text-white transition-smooth">
+                        Consultoría
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Categories -->
+    <section class="section-padding bg-white" id="contabilidad">
+        <div class="container-custom">
+            <!-- Contabilidad Integral -->
+            <div class="mb-20">
+                <div class="text-center space-y-4 mb-16">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">
+                        <span class="text-gradient">Contabilidad</span> Integral
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                        Gestión completa de registros contables, estados financieros y cumplimiento normativo boliviano 
+                        con tecnología moderna y expertise local.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-primary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4zM18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Registros Contables</h3>
+                        <p class="text-text-secondary mb-4">
+                            Mantenimiento completo de libros contables según normativa boliviana. Registro diario de operaciones, 
+                            conciliaciones bancarias y control de inventarios.
+                        </p>
+                        <ul class="text-sm text-text-secondary space-y-2 mb-4">
+                            <li class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Libro Diario y Mayor</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Conciliaciones Bancarias</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Control de Inventarios</span>
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/59171419463?text=Necesito%20información%20sobre%20servicios%20de%20registros%20contables" class="text-primary font-medium hover:text-primary-600 transition-smooth" target="_blank">
+                            Consultar →
+                        </a>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-secondary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-secondary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V4a2 2 0 00-2-2H6zm1 2a1 1 0 000 2h6a1 1 0 100-2H7zm6 7a1 1 0 011 1v3a1 1 0 11-2 0v-3a1 1 0 011-1zm-3 3a1 1 0 100 2h.01a1 1 0 100-2H10zm-4 1a1 1 0 011-1h.01a1 1 0 110 2H7a1 1 0 01-1-1zm1-4a1 1 0 100 2h.01a1 1 0 100-2H7zm2 0a1 1 0 100 2h.01a1 1 0 100-2H9zm2 0a1 1 0 100 2h.01a1 1 0 100-2H11z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Estados Financieros</h3>
+                        <p class="text-text-secondary mb-4">
+                            Elaboración de estados financieros mensuales, trimestrales y anuales bajo normativa boliviana. 
+                            Balance General, Estado de Resultados y Flujo de Efectivo.
+                        </p>
+                        <ul class="text-sm text-text-secondary space-y-2 mb-4">
+                            <li class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Balance General</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Estado de Resultados</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Flujo de Efectivo</span>
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/59171419463?text=Necesito%20información%20sobre%20elaboración%20de%20estados%20financieros" class="text-primary font-medium hover:text-primary-600 transition-smooth" target="_blank">
+                            Consultar →
+                        </a>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-accent-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-accent group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Análisis Financiero</h3>
+                        <p class="text-text-secondary mb-4">
+                            Interpretación y análisis de información financiera para toma de decisiones estratégicas. 
+                            Indicadores de liquidez, rentabilidad y endeudamiento.
+                        </p>
+                        <ul class="text-sm text-text-secondary space-y-2 mb-4">
+                            <li class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Ratios Financieros</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Análisis de Tendencias</span>
+                            </li>
+                            <li class="flex items-center space-x-2">
+                                <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span>Reportes Ejecutivos</span>
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/59171419463?text=Necesito%20información%20sobre%20análisis%20financiero" class="text-primary font-medium hover:text-primary-600 transition-smooth" target="_blank">
+                            Consultar →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Asesoría Tributaria -->
+            <div class="mb-20" id="tributaria">
+                <div class="text-center space-y-4 mb-16">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">
+                        Asesoría <span class="text-gradient">Tributaria</span>
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                        Planificación fiscal estratégica y cumplimiento de obligaciones tributarias en Bolivia. 
+                        Mantenemos tu empresa al día con la normativa del SIN.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Tax Service Card 1 -->
+                    <div class="card group hover:shadow-secondary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-secondary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-secondary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M4 2a1 1 0 011 1v2.101a7.002 7.002 0 0111.601 2.566 1 1 0 11-1.885.666A5.002 5.002 0 005.999 7H9a1 1 0 010 2H4a1 1 0 01-1-1V3a1 1 0 011-1zm.008 9.057a1 1 0 011.276.61A5.002 5.002 0 0014.001 13H11a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0v-2.101a7.002 7.002 0 01-11.601-2.566 1 1 0 01.61-1.276z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Declaraciones Juradas</h3>
+                        <p class="text-text-secondary mb-4">
+                            Preparación y presentación de declaraciones mensuales y anuales ante el SIN. 
+                            IVA, IT, IUE y RC-IVA con cálculos precisos y oportunos.
+                        </p>
+                        <div class="bg-success-50 p-3 rounded-lg mb-4">
+                            <p class="text-sm text-success font-medium">✓ 100% de cumplimiento tributario</p>
+                        </div>
+                        <a href="https://wa.me/59171419463?text=Necesito%20ayuda%20con%20declaraciones%20juradas%20ante%20el%20SIN" class="text-primary font-medium hover:text-primary-600 transition-smooth" target="_blank">
+                            Consultar →
+                        </a>
+                    </div>
+
+                    <!-- Tax Service Card 2 -->
+                    <div class="card group hover:shadow-secondary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-primary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/>
+                                <path fill-rule="evenodd" d="M4 5a2 2 0 012-2v1a2 2 0 002 2h4a2 2 0 002-2V3a2 2 0 012 2v6a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Planificación Fiscal</h3>
+                        <p class="text-text-secondary mb-4">
+                            Estrategias legales para optimizar la carga tributaria de tu empresa. 
+                            Aprovechamiento de beneficios fiscales y deducciones permitidas.
+                        </p>
+                        <div class="bg-warning-50 p-3 rounded-lg mb-4">
+                            <p class="text-sm text-warning font-medium">💡 Ahorro promedio del 15-25%</p>
+                        </div>
+                        <a href="https://wa.me/59171419463?text=Quiero%20optimizar%20la%20carga%20tributaria%20de%20mi%20empresa" class="text-primary font-medium hover:text-primary-600 transition-smooth" target="_blank">
+                            Consultar →
+                        </a>
+                    </div>
+
+                    <!-- Tax Service Card 3 -->
+                    <div class="card group hover:shadow-secondary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-accent-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-accent group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Consultoría Tributaria</h3>
+                        <p class="text-text-secondary mb-4">
+                            Asesoramiento especializado en normativa tributaria boliviana. 
+                            Resolución de consultas y representación ante el SIN.
+                        </p>
+                        <div class="bg-primary-50 p-3 rounded-lg mb-4">
+                            <p class="text-sm text-primary font-medium">🛡️ Protección legal garantizada</p>
+                        </div>
+                        <a href="https://wa.me/59171419463?text=Necesito%20consultoría%20tributaria%20especializada" class="text-primary font-medium hover:text-primary-600 transition-smooth" target="_blank">
+                            Consultar →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Auditoría Externa -->
+            <div class="mb-20" id="auditoria">
+                <div class="text-center space-y-4 mb-16">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">
+                        Auditoría <span class="text-gradient">Externa</span>
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                        Auditorías independientes que fortalecen la transparencia y confianza de tu empresa. 
+                        Certificación profesional bajo estándares internacionales.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                    <div class="space-y-6">
+                        <h3 class="text-2xl font-semibold text-text-primary">¿Por qué una Auditoría Externa?</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 bg-success-100 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">Credibilidad Financiera</h4>
+                                    <p class="text-text-secondary">Aumenta la confianza de inversionistas, bancos y socios comerciales.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 bg-success-100 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">Cumplimiento Normativo</h4>
+                                    <p class="text-text-secondary">Garantiza el cumplimiento de regulaciones bolivianas e internacionales.</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start space-x-3">
+                                <div class="w-6 h-6 bg-success-100 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <svg class="w-4 h-4 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                        <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-text-primary">Mejora de Procesos</h4>
+                                    <p class="text-text-secondary">Identifica oportunidades de mejora en controles internos y procesos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <img src="https://images.pexels.com/photos/7688336/pexels-photo-7688336.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Auditoría externa profesional" class="w-full h-80 object-cover rounded-2xl shadow-medium" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2070&auto=format&fit=crop'; this.onerror=null;" />
+                    </div>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Audit Service Card 1 -->
+                    <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-primary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Auditoría Financiera</h3>
+                        <p class="text-text-secondary mb-4">
+                            Examen independiente de estados financieros para expresar una opinión sobre su razonabilidad 
+                            y conformidad con principios contables.
+                        </p>
+                        <a href="https://wa.me/59171419463?text=Necesito%20una%20auditoría%20financiera%20para%20mi%20empresa" class="text-primary font-medium hover:text-primary-600 transition-smooth" target="_blank">
+                            Solicitar Cotización →
+                        </a>
+                    </div>
+
+                    <!-- Audit Service Card 2 -->
+                    <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-secondary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-secondary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M3 4a1 1 0 011-1h4a1 1 0 010 2H6.414l2.293 2.293a1 1 0 01-1.414 1.414L5 6.414V8a1 1 0 01-2 0V4zm9 1a1 1 0 010-2h4a1 1 0 011 1v4a1 1 0 01-2 0V6.414l-2.293 2.293a1 1 0 11-1.414-1.414L13.586 5H12zm-9 7a1 1 0 012 0v1.586l2.293-2.293a1 1 0 111.414 1.414L6.414 15H8a1 1 0 010 2H4a1 1 0 01-1-1v-4zm13-1a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 010-2h1.586l-2.293-2.293a1 1 0 111.414-1.414L15.586 13H14a1 1 0 01-1-1z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Auditoría Operacional</h3>
+                        <p class="text-text-secondary mb-4">
+                            Evaluación de la eficiencia y efectividad de las operaciones empresariales. 
+                            Identificación de oportunidades de mejora y optimización.
+                        </p>
+                        <a href="https://wa.me/59171419463?text=Quiero%20una%20auditoría%20operacional%20para%20optimizar%20procesos" class="text-primary font-medium hover:text-primary-600 transition-smooth" target="_blank">
+                            Solicitar Cotización →
+                        </a>
+                    </div>
+
+                    <!-- Audit Service Card 3 -->
+                    <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-accent-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-accent group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary mb-3">Auditoría de Cumplimiento</h3>
+                        <p class="text-text-secondary mb-4">
+                            Verificación del cumplimiento de leyes, reglamentos y políticas internas. 
+                            Evaluación de controles internos y procedimientos.
+                        </p>
+                        <a href="https://wa.me/59171419463?text=Necesito%20auditoría%20de%20cumplimiento%20normativo" class="text-primary font-medium hover:text-primary-600 transition-smooth" target="_blank">
+                            Solicitar Cotización →
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Consultoría Financiera -->
+            <div class="mb-20" id="consultoria">
+                <div class="text-center space-y-4 mb-16">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">
+                        Consultoría <span class="text-gradient">Financiera</span>
+                    </h2>
+                    <p class="text-lg text-text-secondary max-w-3xl mx-auto">
+                        Asesoramiento estratégico para el crecimiento y optimización financiera de tu empresa. 
+                        Soluciones personalizadas para cada etapa del negocio.
+                    </p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Consulting Service Card 1 -->
+                    <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-primary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-text-primary mb-3">Planificación Estratégica</h3>
+                        <p class="text-text-secondary mb-4 text-sm">
+                            Desarrollo de planes financieros a corto, mediano y largo plazo alineados con objetivos empresariales.
+                        </p>
+                        <a href="https://wa.me/59171419463?text=Necesito%20planificación%20estratégica%20financiera" class="text-primary font-medium hover:text-primary-600 transition-smooth text-sm" target="_blank">
+                            Consultar →
+                        </a>
+                    </div>
+
+                    <!-- Consulting Service Card 2 -->
+                    <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-secondary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-secondary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M4 4a2 2 0 00-2 2v4a2 2 0 002 2V6h10a2 2 0 00-2-2H4zm2 6a2 2 0 012-2h8a2 2 0 012 2v4a2 2 0 01-2 2H8a2 2 0 01-2-2v-4zm6 4a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-text-primary mb-3">Gestión de Flujo de Caja</h3>
+                        <p class="text-text-secondary mb-4 text-sm">
+                            Optimización del flujo de efectivo para garantizar liquidez y maximizar rentabilidad operativa.
+                        </p>
+                        <a href="https://wa.me/59171419463?text=Necesito%20optimizar%20el%20flujo%20de%20caja%20de%20mi%20empresa" class="text-primary font-medium hover:text-primary-600 transition-smooth text-sm" target="_blank">
+                            Consultar →
+                        </a>
+                    </div>
+
+                    <!-- Consulting Service Card 3 -->
+                    <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-accent-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-accent group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-text-primary mb-3">Análisis de Costos</h3>
+                        <p class="text-text-secondary mb-4 text-sm">
+                            Identificación y optimización de estructura de costos para mejorar márgenes de rentabilidad.
+                        </p>
+                        <a href="https://wa.me/59171419463?text=Quiero%20optimizar%20los%20costos%20de%20mi%20empresa" class="text-primary font-medium hover:text-primary-600 transition-smooth text-sm" target="_blank">
+                            Consultar →
+                        </a>
+                    </div>
+
+                    <!-- Consulting Service Card 4 -->
+                    <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2">
+                        <div class="w-12 h-12 bg-success-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-success group-hover:text-white transition-all duration-300">
+                            <svg class="w-6 h-6 text-success group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-lg font-semibold text-text-primary mb-3">Evaluación de Proyectos</h3>
+                        <p class="text-text-secondary mb-4 text-sm">
+                            Análisis de viabilidad financiera de proyectos de inversión y expansión empresarial.
+                        </p>
+                        <a href="https://wa.me/59171419463?text=Necesito%20evaluar%20la%20viabilidad%20de%20un%20proyecto%20de%20inversión" class="text-primary font-medium hover:text-primary-600 transition-smooth text-sm" target="_blank">
+                            Consultar →
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Comparison Matrix -->
+    <section class="section-padding bg-surface">
+        <div class="container-custom">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">
+                    Comparación de <span class="text-gradient">Servicios</span>
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Encuentra el servicio ideal para tu empresa según su tamaño y necesidades específicas
+                </p>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full bg-white rounded-2xl shadow-medium overflow-hidden">
+                    <thead class="bg-gradient-to-r from-primary to-secondary text-white">
+                        <tr>
+                            <th class="px-6 py-4 text-left font-semibold">Servicio</th>
+                            <th class="px-6 py-4 text-center font-semibold">Startups</th>
+                            <th class="px-6 py-4 text-center font-semibold">PYMES</th>
+                            <th class="px-6 py-4 text-center font-semibold">Grandes Empresas</th>
+                            <th class="px-6 py-4 text-center font-semibold">Tiempo Estimado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-surface-200">
+                        <tr class="hover:bg-surface-50 transition-smooth">
+                            <td class="px-6 py-4 font-medium text-text-primary">Registros Contables</td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center text-text-secondary">5-10 días</td>
+                        </tr>
+                        <tr class="hover:bg-surface-50 transition-smooth">
+                            <td class="px-6 py-4 font-medium text-text-primary">Estados Financieros</td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center text-text-secondary">7-15 días</td>
+                        </tr>
+                        <tr class="hover:bg-surface-50 transition-smooth">
+                            <td class="px-6 py-4 font-medium text-text-primary">Declaraciones Tributarias</td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center text-text-secondary">3-5 días</td>
+                        </tr>
+                        <tr class="hover:bg-surface-50 transition-smooth">
+                            <td class="px-6 py-4 font-medium text-text-primary">Auditoría Externa</td>
+                            <td class="px-6 py-4 text-center">
+                                <span class="text-text-muted">-</span>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center text-text-secondary">30-60 días</td>
+                        </tr>
+                        <tr class="hover:bg-surface-50 transition-smooth">
+                            <td class="px-6 py-4 font-medium text-text-primary">Consultoría Financiera</td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center">
+                                <svg class="w-5 h-5 text-success mx-auto" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                            </td>
+                            <td class="px-6 py-4 text-center text-text-secondary">15-30 días</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Workflow -->
+    <section class="section-padding bg-white">
+        <div class="container-custom">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">
+                    Nuestro <span class="text-gradient">Proceso</span>
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Metodología probada que garantiza resultados excepcionales en cada proyecto
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Process Step 1 -->
+                <div class="text-center space-y-4">
+                    <div class="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto">
+                        <span class="text-2xl font-bold text-primary">1</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary">Diagnóstico Inicial</h3>
+                    <p class="text-text-secondary">
+                        Evaluamos tu situación financiera actual y identificamos oportunidades de mejora específicas.
+                    </p>
+                </div>
+
+                <!-- Process Step 2 -->
+                <div class="text-center space-y-4">
+                    <div class="w-16 h-16 bg-secondary-100 rounded-full flex items-center justify-center mx-auto">
+                        <span class="text-2xl font-bold text-secondary">2</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary">Propuesta Personalizada</h3>
+                    <p class="text-text-secondary">
+                        Diseñamos una solución a medida que se adapte perfectamente a tus necesidades y presupuesto.
+                    </p>
+                </div>
+
+                <!-- Process Step 3 -->
+                <div class="text-center space-y-4">
+                    <div class="w-16 h-16 bg-accent-100 rounded-full flex items-center justify-center mx-auto">
+                        <span class="text-2xl font-bold text-accent">3</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary">Implementación</h3>
+                    <p class="text-text-secondary">
+                        Ejecutamos el plan con precisión, manteniendo comunicación constante durante todo el proceso.
+                    </p>
+                </div>
+
+                <!-- Process Step 4 -->
+                <div class="text-center space-y-4">
+                    <div class="w-16 h-16 bg-success-100 rounded-full flex items-center justify-center mx-auto">
+                        <span class="text-2xl font-bold text-success">4</span>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary">Seguimiento Continuo</h3>
+                    <p class="text-text-secondary">
+                        Monitoreamos resultados y brindamos soporte continuo para asegurar el éxito a largo plazo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-padding bg-gradient-to-br from-primary to-secondary text-white relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="cta-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+                        <circle cx="10" cy="10" r="2" fill="currentColor"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#cta-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="container-custom relative">
+            <div class="text-center space-y-8 max-w-4xl mx-auto">
+                <h2 class="text-3xl lg:text-5xl font-bold">
+                    ¿Listo para optimizar tu gestión financiera?
+                </h2>
+                <p class="text-xl opacity-90 leading-relaxed">
+                    Obtén una consulta gratuita personalizada y descubre cómo nuestros servicios pueden 
+                    transformar la salud financiera de tu empresa. Nuestros expertos están listos para ayudarte.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="https://wa.me/59171419463?text=Hola,%20quiero%20una%20consulta%20gratuita%20sobre%20sus%20servicios%20contables" class="bg-white text-primary font-semibold py-4 px-8 rounded-lg hover:bg-gray-100 transition-all duration-300 flex items-center justify-center space-x-2" target="_blank">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.386"/>
+                        </svg>
+                        <span>Consulta Gratuita por WhatsApp</span>
+                    </a>
+                    <a href="contact.html" class="border-2 border-white text-white font-semibold py-4 px-8 rounded-lg hover:bg-white hover:text-primary transition-all duration-300 text-center">
+                        Programar Reunión
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white">
+        <div class="container-custom section-padding">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold">ConfiaCont Professional</h3>
+                            <p class="text-sm text-gray-400">Tu socio estratégico financiero</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm">
+                        Expertos en contabilidad y consultoría financiera en Bolivia. 
+                        Transformamos la complejidad financiera en claridad empresarial.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold">Enlaces Rápidos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="homepage.html" class="text-gray-300 hover:text-primary transition-smooth">Inicio</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-primary transition-smooth">Sobre Nosotros</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-primary transition-smooth">Servicios</a></li>
+                        <li><a href="client_success_center.html" class="text-gray-300 hover:text-primary transition-smooth">Clientes</a></li>
+                        <li><a href="resources.html" class="text-gray-300 hover:text-primary transition-smooth">Recursos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold">Servicios</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#contabilidad" class="text-gray-300 hover:text-primary transition-smooth">Contabilidad Integral</a></li>
+                        <li><a href="#tributaria" class="text-gray-300 hover:text-primary transition-smooth">Asesoría Tributaria</a></li>
+                        <li><a href="#auditoria" class="text-gray-300 hover:text-primary transition-smooth">Auditoría Externa</a></li>
+                        <li><a href="#consultoria" class="text-gray-300 hover:text-primary transition-smooth">Consultoría Financiera</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold">Contacto</h4>
+                    <div class="space-y-3 text-sm">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-300">Cochabamba, Bolivia</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                            </svg>
+                            <span class="text-gray-300">+59171419463</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                            </svg>
+                            <span class="text-gray-300">info@confiacont.bo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">
+                    © 2025 ConfiaCont Professional. Todos los derechos reservados.
+                </p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                        </svg>
+                    </a>
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                        </svg>
+                    </a>
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="https://wa.me/59171419463?text=Hola,%20necesito%20información%20sobre%20sus%20servicios%20contables" class="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-strong transition-all duration-300 hover:scale-110 flex items-center justify-center group" target="_blank">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.386"/>
+            </svg>
+            <span class="absolute right-full mr-3 bg-gray-800 text-white px-2 py-1 rounded text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                ¡Consulta nuestros servicios!
+            </span>
+        </a>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for service category navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add scroll effect to navbar
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                navbar.classList.add('shadow-medium');
+            } else {
+                navbar.classList.remove('shadow-medium');
+            }
+        });
+
+        // Service cards animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-slide-up');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all service cards
+        document.querySelectorAll('.card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Service category quick navigation highlighting
+        window.addEventListener('scroll', function() {
+            const sections = ['contabilidad', 'tributaria', 'auditoria', 'consultoria'];
+            const navLinks = document.querySelectorAll('a[href^="#"]');
+            
+            sections.forEach(sectionId => {
+                const section = document.getElementById(sectionId);
+                if (section) {
+                    const rect = section.getBoundingClientRect();
+                    const navLink = document.querySelector(`a[href="#${sectionId}"]`);
+                    
+                    if (rect.top <= 100 && rect.bottom >= 100) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('bg-primary', 'text-white');
+                            link.classList.add('bg-white', 'text-primary');
+                        });
+                        if (navLink) {
+                            navLink.classList.remove('bg-white', 'text-primary');
+                            navLink.classList.add('bg-primary', 'text-white');
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>

@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recursos Financieros - ConfiaCont Professional | Guías y Herramientas para Empresas Bolivianas</title>
+    <meta name="description" content="Centro de recursos financieros de ConfiaCont: calendario tributario, calculadoras financieras, guías descargables y actualizaciones regulatorias para empresas en Bolivia." />
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fconfiacont8363back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <nav class="bg-white shadow-soft sticky top-0 z-50">
+        <div class="container-custom">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-12 h-12 bg-gradient-to-br from-primary to-secondary rounded-xl flex items-center justify-center">
+                        <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-text-primary">ConfiaCont</h1>
+                        <p class="text-xs text-text-secondary">Professional</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary transition-smooth">Inicio</a>
+                    <a href="about.html" class="text-text-secondary hover:text-primary transition-smooth">Sobre Nosotros</a>
+                    <a href="services.html" class="text-text-secondary hover:text-primary transition-smooth">Servicios</a>
+                    <a href="client_success_center.html" class="text-text-secondary hover:text-primary transition-smooth">Clientes</a>
+                    <a href="resources.html" class="text-primary font-semibold border-b-2 border-primary pb-1">Recursos</a>
+                    <a href="contact.html" class="text-text-secondary hover:text-primary transition-smooth">Contacto</a>
+                </div>
+
+                <!-- WhatsApp CTA Button -->
+                <div class="hidden lg:block">
+                    <a href="https://wa.me/59171419463?text=Hola,%20necesito%20consultoría%20financiera%20para%20mi%20empresa" class="btn-primary flex items-center space-x-2" target="_blank">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.386"/>
+                        </svg>
+                        <span>Consulta Gratis</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden p-2" id="mobile-menu-btn">
+                    <svg class="w-6 h-6 text-text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div class="lg:hidden hidden" id="mobile-menu">
+                <div class="py-4 space-y-4 border-t border-surface-200">
+                    <a href="homepage.html" class="block text-text-secondary">Inicio</a>
+                    <a href="about.html" class="block text-text-secondary">Sobre Nosotros</a>
+                    <a href="services.html" class="block text-text-secondary">Servicios</a>
+                    <a href="client_success_center.html" class="block text-text-secondary">Clientes</a>
+                    <a href="resources.html" class="block text-primary font-semibold">Recursos</a>
+                    <a href="contact.html" class="block text-text-secondary">Contacto</a>
+                    <a href="https://wa.me/59171419463?text=Hola,%20necesito%20consultoría%20financiera%20para%20mi%20empresa" class="btn-primary inline-flex items-center space-x-2 mt-4" target="_blank">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.386"/>
+                        </svg>
+                        <span>Consulta Gratis</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative bg-gradient-to-br from-primary-50 to-secondary-50 overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-5">
+            <svg class="w-full h-full" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="currentColor" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#grid)" class="text-primary"/>
+            </svg>
+        </div>
+
+        <div class="container-custom section-padding relative">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Hero Content -->
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <h1 class="text-4xl lg:text-6xl font-bold text-text-primary leading-tight">
+                            <span class="text-gradient">Recursos</span> que impulsan tu 
+                            <span class="text-secondary">crecimiento</span>
+                        </h1>
+                        <p class="text-lg text-text-secondary leading-relaxed">
+                            Centro de conocimiento financiero especializado en el entorno boliviano. 
+                            Herramientas, guías y actualizaciones que transforman la complejidad 
+                            regulatoria en oportunidades de crecimiento empresarial.
+                        </p>
+                    </div>
+
+                    <!-- Search Bar -->
+                    <div class="relative">
+                        <div class="flex">
+                            <input type="text" placeholder="Buscar recursos, guías, calculadoras..." class="input-field rounded-r-none flex-1" id="resource-search" />
+                            <button class="bg-primary text-white px-6 py-3 rounded-r-lg hover:bg-primary-600 transition-smooth flex items-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Quick Access Buttons -->
+                    <div class="flex flex-wrap gap-3">
+                        <button class="bg-white text-primary border border-primary px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-smooth text-sm font-medium" data-filter="calendar">
+                            📅 Calendario Tributario
+                        </button>
+                        <button class="bg-white text-primary border border-primary px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-smooth text-sm font-medium" data-filter="calculator">
+                            🧮 Calculadoras
+                        </button>
+                        <button class="bg-white text-primary border border-primary px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-smooth text-sm font-medium" data-filter="guide">
+                            📚 Guías
+                        </button>
+                        <button class="bg-white text-primary border border-primary px-4 py-2 rounded-lg hover:bg-primary hover:text-white transition-smooth text-sm font-medium" data-filter="update">
+                            📢 Actualizaciones
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Hero Image -->
+                <div class="relative">
+                    <div class="relative z-10">
+                        <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Recursos financieros y herramientas para empresas bolivianas" class="w-full h-96 lg:h-[500px] object-cover rounded-2xl shadow-strong" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=2070&auto=format&fit=crop'; this.onerror=null;" />
+                    </div>
+                    <!-- Floating Elements -->
+                    <div class="absolute -top-4 -right-4 w-24 h-24 bg-primary-100 rounded-full opacity-60"></div>
+                    <div class="absolute -bottom-4 -left-4 w-32 h-32 bg-secondary-100 rounded-full opacity-40"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Resources Section -->
+    <section class="section-padding bg-white">
+        <div class="container-custom">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">
+                    Recursos <span class="text-gradient">Destacados</span>
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Herramientas esenciales para la gestión financiera de tu empresa en Bolivia
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="resources-grid">
+                <!-- Tax Calendar -->
+                <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2" data-category="calendar">
+                    <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-300">
+                        <svg class="w-6 h-6 text-primary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Calendario Tributario 2025</h3>
+                    <p class="text-text-secondary mb-4">
+                        Fechas importantes de vencimientos tributarios en Bolivia. Actualizado mensualmente con todas las obligaciones fiscales.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-success font-medium">📅 Actualizado: Oct 2025</span>
+                        <button class="text-primary font-medium hover:text-primary-600 transition-smooth download-btn" data-resource="calendario-tributario-2025.pdf">
+                            Descargar →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- ROI Calculator -->
+                <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2" data-category="calculator">
+                    <div class="w-12 h-12 bg-secondary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary group-hover:text-white transition-all duration-300">
+                        <svg class="w-6 h-6 text-secondary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 5a2 2 0 012-2h7a2 2 0 012 2v4a2 2 0 01-2 2H9l-3 3v-3H4a2 2 0 01-2-2V5zM15 7v2a4 4 0 01-4 4H9.828l-1.766 1.767c.28.149.599.233.938.233h2l3 3v-3h2a2 2 0 002-2V9a2 2 0 00-2-2h-1z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Calculadora de ROI</h3>
+                    <p class="text-text-secondary mb-4">
+                        Herramienta interactiva para calcular el retorno de inversión de tus proyectos empresariales en el contexto boliviano.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-accent font-medium">🧮 Interactiva</span>
+                        <button class="text-primary font-medium hover:text-primary-600 transition-smooth calculator-btn" data-calculator="roi">
+                            Usar Calculadora →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tax Guide -->
+                <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2" data-category="guide">
+                    <div class="w-12 h-12 bg-accent-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-accent group-hover:text-white transition-all duration-300">
+                        <svg class="w-6 h-6 text-accent group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Guía Tributaria Empresarial</h3>
+                    <p class="text-text-secondary mb-4">
+                        Manual completo sobre obligaciones tributarias para empresas en Bolivia. Incluye ejemplos prácticos y casos de estudio.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-warning font-medium">📚 45 páginas</span>
+                        <button class="text-primary font-medium hover:text-primary-600 transition-smooth download-btn" data-resource="guia-tributaria-empresarial.pdf">
+                            Descargar →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Regulatory Updates -->
+                <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2" data-category="update">
+                    <div class="w-12 h-12 bg-success-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-success group-hover:text-white transition-all duration-300">
+                        <svg class="w-6 h-6 text-success group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Actualizaciones Regulatorias</h3>
+                    <p class="text-text-secondary mb-4">
+                        Últimos cambios en la normativa tributaria y contable boliviana. Mantente al día con las modificaciones legales.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-error font-medium">🔔 Nuevo: Oct 2025</span>
+                        <button class="text-primary font-medium hover:text-primary-600 transition-smooth" onclick="showUpdates()">
+                            Ver Actualizaciones →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Cash Flow Calculator -->
+                <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2" data-category="calculator">
+                    <div class="w-12 h-12 bg-primary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-white transition-all duration-300">
+                        <svg class="w-6 h-6 text-primary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4zM18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Calculadora de Flujo de Caja</h3>
+                    <p class="text-text-secondary mb-4">
+                        Proyecta y analiza el flujo de efectivo de tu empresa con esta herramienta especializada para el mercado boliviano.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-accent font-medium">💰 Proyecciones</span>
+                        <button class="text-primary font-medium hover:text-primary-600 transition-smooth calculator-btn" data-calculator="cashflow">
+                            Usar Calculadora →
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Business Growth Guide -->
+                <div class="card group hover:shadow-primary cursor-pointer transition-all duration-300 hover:-translate-y-2" data-category="guide">
+                    <div class="w-12 h-12 bg-secondary-100 rounded-xl flex items-center justify-center mb-4 group-hover:bg-secondary group-hover:text-white transition-all duration-300">
+                        <svg class="w-6 h-6 text-secondary group-hover:text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-text-primary mb-3">Guía de Crecimiento Empresarial</h3>
+                    <p class="text-text-secondary mb-4">
+                        Estrategias financieras para el crecimiento sostenible de empresas en el mercado boliviano. Casos de éxito incluidos.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-success font-medium">📈 Estrategias</span>
+                        <button class="text-primary font-medium hover:text-primary-600 transition-smooth download-btn" data-resource="guia-crecimiento-empresarial.pdf">
+                            Descargar →
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Calculators Section -->
+    <section class="section-padding bg-surface">
+        <div class="container-custom">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">
+                    Calculadoras <span class="text-gradient">Financieras</span>
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Herramientas interactivas para tomar decisiones financieras informadas
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- ROI Calculator Widget -->
+                <div class="card">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-primary-100 rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 5a2 2 0 012-2h7a2 2 0 012 2v4a2 2 0 01-2 2H9l-3 3v-3H4a2 2 0 01-2-2V5zM15 7v2a4 4 0 01-4 4H9.828l-1.766 1.767c.28.149.599.233.938.233h2l3 3v-3h2a2 2 0 002-2V9a2 2 0 00-2-2h-1z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary">Calculadora de ROI</h3>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-text-secondary mb-2">Inversión Inicial (BOB)</label>
+                            <input type="number" class="input-field" placeholder="100,000" id="roi-investment" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-text-secondary mb-2">Ganancia Total (BOB)</label>
+                            <input type="number" class="input-field" placeholder="150,000" id="roi-profit" />
+                        </div>
+                        <button class="btn-primary w-full" onclick="calculateROI()">Calcular ROI</button>
+                        <div class="bg-primary-50 p-4 rounded-lg hidden" id="roi-result">
+                            <p class="text-sm text-text-secondary">Tu ROI es:</p>
+                            <p class="text-2xl font-bold text-primary" id="roi-percentage">0%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tax Calculator Widget -->
+                <div class="card">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-secondary-100 rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M4 4a2 2 0 00-2 2v1h16V6a2 2 0 00-2-2H4zM18 9H2v5a2 2 0 002 2h12a2 2 0 002-2V9zM4 13a1 1 0 011-1h1a1 1 0 110 2H5a1 1 0 01-1-1zm5-1a1 1 0 100 2h1a1 1 0 100-2H9z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold text-text-primary">Calculadora de IVA</h3>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-text-secondary mb-2">Monto Base (BOB)</label>
+                            <input type="number" class="input-field" placeholder="1,000" id="tax-base" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-text-secondary mb-2">Tasa de IVA (%)</label>
+                            <select class="input-field" id="tax-rate">
+                                <option value="13">13% - Tasa General</option>
+                                <option value="0">0% - Exento</option>
+                            </select>
+                        </div>
+                        <button class="btn-secondary w-full" onclick="calculateTax()">Calcular IVA</button>
+                        <div class="bg-secondary-50 p-4 rounded-lg hidden" id="tax-result">
+                            <div class="space-y-2">
+                                <div class="flex justify-between">
+                                    <span class="text-sm text-text-secondary">Monto Base:</span>
+                                    <span class="font-medium" id="tax-base-result">BOB 0</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-sm text-text-secondary">IVA:</span>
+                                    <span class="font-medium" id="tax-amount-result">BOB 0</span>
+                                </div>
+                                <div class="flex justify-between border-t pt-2">
+                                    <span class="font-semibold text-text-primary">Total:</span>
+                                    <span class="font-bold text-secondary" id="tax-total-result">BOB 0</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription Section -->
+    <section class="section-padding bg-gradient-to-br from-primary to-secondary text-white relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="newsletter-pattern" width="20" height="20" patternUnits="userSpaceOnUse">
+                        <circle cx="10" cy="10" r="2" fill="currentColor"/>
+                    </pattern>
+                </defs>
+                <rect width="100" height="100" fill="url(#newsletter-pattern)"/>
+            </svg>
+        </div>
+
+        <div class="container-custom relative">
+            <div class="max-w-4xl mx-auto text-center space-y-8">
+                <div class="space-y-4">
+                    <h2 class="text-3xl lg:text-5xl font-bold">
+                        Mantente <span class="text-yellow-200">Actualizado</span>
+                    </h2>
+                    <p class="text-xl opacity-90 leading-relaxed">
+                        Recibe las últimas actualizaciones tributarias, guías financieras y recursos 
+                        exclusivos directamente en tu correo. Información especializada para empresas bolivianas.
+                    </p>
+                </div>
+
+                <!-- Newsletter Form -->
+                <div class="max-w-md mx-auto">
+                    <form class="flex flex-col sm:flex-row gap-4" id="newsletter-form">
+                        <input type="email" placeholder="tu@empresa.com" class="flex-1 px-4 py-3 rounded-lg text-text-primary focus:outline-none focus:ring-2 focus:ring-white" id="newsletter-email" required />
+                        <button type="submit" class="bg-white text-primary font-semibold py-3 px-6 rounded-lg hover:bg-gray-100 transition-all duration-300 whitespace-nowrap">
+                            Suscribirse
+                        </button>
+                    </form>
+                    <p class="text-sm opacity-75 mt-3">
+                        📧 Boletín mensual • 🔒 Sin spam • ✉️ Cancela cuando quieras
+                    </p>
+                </div>
+
+                <!-- Benefits -->
+                <div class="grid md:grid-cols-3 gap-6 mt-12">
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-semibold mb-2">Calendario Tributario</h3>
+                        <p class="text-sm opacity-90">Fechas importantes actualizadas mensualmente</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clip-rule="evenodd"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-semibold mb-2">Actualizaciones Legales</h3>
+                        <p class="text-sm opacity-90">Cambios normativos que afectan tu empresa</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-3">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-semibold mb-2">Guías Exclusivas</h3>
+                        <p class="text-sm opacity-90">Contenido premium para suscriptores</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Updates Section -->
+    <section class="section-padding bg-white">
+        <div class="container-custom">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-3xl lg:text-4xl font-bold text-text-primary">
+                    Últimas <span class="text-gradient">Actualizaciones</span>
+                </h2>
+                <p class="text-lg text-text-secondary max-w-2xl mx-auto">
+                    Mantente informado sobre los cambios más recientes en la normativa boliviana
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Update 1 -->
+                <div class="card border-l-4 border-l-primary">
+                    <div class="flex items-center space-x-2 mb-3">
+                        <span class="bg-primary text-white text-xs px-2 py-1 rounded-full font-medium">NUEVO</span>
+                        <span class="text-sm text-text-secondary">02 Oct 2025</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-3">
+                        Modificaciones al Régimen Tributario Integrado
+                    </h3>
+                    <p class="text-text-secondary text-sm mb-4">
+                        Nuevas disposiciones para pequeñas empresas que afectan las declaraciones mensuales y anuales.
+                    </p>
+                    <a href="javascript:void(0)" class="text-primary font-medium hover:text-primary-600 transition-smooth text-sm">
+                        Leer más →
+                    </a>
+                </div>
+
+                <!-- Update 2 -->
+                <div class="card border-l-4 border-l-secondary">
+                    <div class="flex items-center space-x-2 mb-3">
+                        <span class="bg-secondary text-white text-xs px-2 py-1 rounded-full font-medium">IMPORTANTE</span>
+                        <span class="text-sm text-text-secondary">28 Sep 2025</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-3">
+                        Cambios en Facturación Electrónica
+                    </h3>
+                    <p class="text-text-secondary text-sm mb-4">
+                        Actualización del sistema de facturación electrónica con nuevos requisitos técnicos.
+                    </p>
+                    <a href="javascript:void(0)" class="text-primary font-medium hover:text-primary-600 transition-smooth text-sm">
+                        Leer más →
+                    </a>
+                </div>
+
+                <!-- Update 3 -->
+                <div class="card border-l-4 border-l-accent">
+                    <div class="flex items-center space-x-2 mb-3">
+                        <span class="bg-accent text-white text-xs px-2 py-1 rounded-full font-medium">RECORDATORIO</span>
+                        <span class="text-sm text-text-secondary">25 Sep 2025</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-text-primary mb-3">
+                        Vencimientos Tributarios Octubre
+                    </h3>
+                    <p class="text-text-secondary text-sm mb-4">
+                        Recordatorio de las fechas de vencimiento para declaraciones y pagos del mes de octubre.
+                    </p>
+                    <a href="javascript:void(0)" class="text-primary font-medium hover:text-primary-600 transition-smooth text-sm">
+                        Ver calendario →
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="https://wa.me/59171419463?text=Hola,%20necesito%20más%20información%20sobre%20las%20actualizaciones%20tributarias" class="btn-primary" target="_blank">
+                    Consultar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white">
+        <div class="container-custom section-padding">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary to-secondary rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold">ConfiaCont Professional</h3>
+                            <p class="text-sm text-gray-400">Tu socio estratégico financiero</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm">
+                        Expertos en contabilidad y consultoría financiera en Bolivia. 
+                        Transformamos la complejidad financiera en claridad empresarial.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold">Enlaces Rápidos</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="homepage.html" class="text-gray-300 hover:text-primary transition-smooth">Inicio</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-primary transition-smooth">Sobre Nosotros</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-primary transition-smooth">Servicios</a></li>
+                        <li><a href="client_success_center.html" class="text-gray-300 hover:text-primary transition-smooth">Clientes</a></li>
+                        <li><a href="resources.html" class="text-gray-300 hover:text-primary transition-smooth">Recursos</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold">Servicios</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="services.html" class="text-gray-300 hover:text-primary transition-smooth">Contabilidad Integral</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-primary transition-smooth">Asesoría Tributaria</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-primary transition-smooth">Auditoría Externa</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-primary transition-smooth">Consultoría Financiera</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-4">
+                    <h4 class="text-lg font-semibold">Contacto</h4>
+                    <div class="space-y-3 text-sm">
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-300">Cochabamba, Bolivia</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                            </svg>
+                            <span class="text-gray-300">+59171419463</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <svg class="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                            </svg>
+                            <span class="text-gray-300">info@confiacont.bo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">
+                    © 2025 ConfiaCont Professional. Todos los derechos reservados.
+                </p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                        </svg>
+                    </a>
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                        </svg>
+                    </a>
+                    <a href="javascript:void(0)" class="text-gray-400 hover:text-primary transition-smooth">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="https://wa.me/59171419463?text=Hola,%20necesito%20información%20sobre%20recursos%20financieros" class="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-strong transition-all duration-300 hover:scale-110 flex items-center justify-center group" target="_blank">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.893 3.386"/>
+            </svg>
+            <span class="absolute right-full mr-3 bg-gray-800 text-white px-2 py-1 rounded text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                ¡Consulta sobre recursos!
+            </span>
+        </a>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Resource Search and Filter
+        const searchInput = document.getElementById('resource-search');
+        const filterButtons = document.querySelectorAll('[data-filter]');
+        const resourceCards = document.querySelectorAll('[data-category]');
+
+        // Search functionality
+        searchInput.addEventListener('input', function() {
+            const searchTerm = this.value.toLowerCase();
+            resourceCards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                const description = card.querySelector('p').textContent.toLowerCase();
+                
+                if (title.includes(searchTerm) || description.includes(searchTerm)) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        });
+
+        // Filter functionality
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                const filter = this.getAttribute('data-filter');
+                
+                // Update button states
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('bg-primary', 'text-white');
+                    btn.classList.add('bg-white', 'text-primary');
+                });
+                this.classList.remove('bg-white', 'text-primary');
+                this.classList.add('bg-primary', 'text-white');
+
+                // Filter resources
+                resourceCards.forEach(card => {
+                    const category = card.getAttribute('data-category');
+                    if (filter === 'all' || category === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Download functionality
+        document.querySelectorAll('.download-btn').forEach(button => {
+            button.addEventListener('click', function() {
+                const resource = this.getAttribute('data-resource');
+                
+                // Show download confirmation
+                const originalText = this.textContent;
+                this.textContent = 'Descargando...';
+                this.disabled = true;
+                
+                setTimeout(() => {
+                    this.textContent = '✓ Descargado';
+                    setTimeout(() => {
+                        this.textContent = originalText;
+                        this.disabled = false;
+                    }, 2000);
+                }, 1000);
+
+                // Track download (in real app, this would trigger actual download)
+                console.log(`Downloading: ${resource}`);
+            });
+        });
+
+        // Calculator functionality
+        function calculateROI() {
+            const investment = parseFloat(document.getElementById('roi-investment').value);
+            const profit = parseFloat(document.getElementById('roi-profit').value);
+            
+            if (investment && profit) {
+                const roi = ((profit - investment) / investment) * 100;
+                document.getElementById('roi-percentage').textContent = roi.toFixed(2) + '%';
+                document.getElementById('roi-result').classList.remove('hidden');
+            }
+        }
+
+        function calculateTax() {
+            const base = parseFloat(document.getElementById('tax-base').value);
+            const rate = parseFloat(document.getElementById('tax-rate').value);
+            
+            if (base) {
+                const taxAmount = (base * rate) / 100;
+                const total = base + taxAmount;
+                
+                document.getElementById('tax-base-result').textContent = `BOB ${base.toLocaleString()}`;
+                document.getElementById('tax-amount-result').textContent = `BOB ${taxAmount.toLocaleString()}`;
+                document.getElementById('tax-total-result').textContent = `BOB ${total.toLocaleString()}`;
+                document.getElementById('tax-result').classList.remove('hidden');
+            }
+        }
+
+        // Newsletter subscription
+        document.getElementById('newsletter-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.getElementById('newsletter-email').value;
+            
+            if (email) {
+                // Show success message
+                const button = this.querySelector('button');
+                const originalText = button.textContent;
+                button.textContent = '¡Suscrito!';
+                button.disabled = true;
+                
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.disabled = false;
+                    document.getElementById('newsletter-email').value = '';
+                }, 3000);
+                
+                console.log(`Newsletter subscription: ${email}`);
+            }
+        });
+
+        // Show updates function
+        function showUpdates() {
+            alert('Función de actualizaciones regulatorias. En la aplicación real, esto abriría una página detallada con todas las actualizaciones.');
+        }
+
+        // Add scroll effect to navbar
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                navbar.classList.add('shadow-medium');
+            } else {
+                navbar.classList.remove('shadow-medium');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
